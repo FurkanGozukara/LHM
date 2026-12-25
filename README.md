@@ -1,3 +1,58 @@
+<!-- SECOURSES:START -->
+<div align="center">
+
+# LHM: Animatable 3D Human Avatar From One Photo in Seconds
+
+**The official code of LHM, a large model from Alibaba's Tongyi Lab that rebuilds a person from a single image as a 3D avatar you can animate with a motion video.**
+
+<a href="https://www.patreon.com/c/SECourses"><img src="https://img.shields.io/badge/Patreon-Get%20the%20files-F96854?style=for-the-badge&amp;logo=patreon&amp;logoColor=white" alt="SECourses on Patreon"></a>
+<a href="https://furkangozukara.com/"><img src="https://img.shields.io/badge/Guide-furkangozukara.com-0EA5E9?style=for-the-badge&amp;logo=readthedocs&amp;logoColor=white" alt="Guide on furkangozukara.com"></a>
+<a href="https://www.youtube.com/watch?v=yysvBBZEskM"><img src="https://img.shields.io/badge/YouTube-SECourses-C50C0C?style=for-the-badge&amp;logo=youtube&amp;logoColor=white" alt="SECourses video tutorial on YouTube"></a>
+<a href="https://discord.com/servers/software-engineering-courses-secourses-772774097734074388"><img src="https://img.shields.io/badge/Discord-Community-5865F2?style=for-the-badge&amp;logo=discord&amp;logoColor=white" alt="SECourses Discord community"></a>
+
+</div>
+
+> [!IMPORTANT]
+> **SECourses keeps this copy for its Patreon members.** Our own 1-click installers, apps and updates are on Patreon: **[SECourses on Patreon](https://www.patreon.com/c/SECourses)**
+>
+> Questions? Ask me through [the About page of furkangozukara.com](https://furkangozukara.com/about/).
+>
+> Original project: [aigc3d/LHM](https://github.com/aigc3d/LHM)
+
+LHM, the Large Animatable Human Reconstruction Model, turns one photo of a person into a 3D avatar within seconds. The avatar can then follow the motion from a video. Its authors work at Alibaba's Tongyi Lab and also offer ComfyUI nodes.
+
+The links below cover the 3D and motion transfer apps that we install and maintain.
+
+## 📺 Video tutorials
+
+<table>
+<tr>
+<td width="50%" align="center" valign="top"><a href="https://www.youtube.com/watch?v=yysvBBZEskM"><img src="https://img.youtube.com/vi/yysvBBZEskM/maxresdefault.jpg" width="100%" alt="Which Henge Studio Fits Your Video? Motion Transfer, Character Swap or Head Swap"></a><br><a href="https://www.youtube.com/watch?v=yysvBBZEskM"><b>Which Henge Studio Fits Your Video? Motion Transfer, Character Swap or Head Swap</b></a><br><a href="https://furkangozukara.com/videos/my-husky-learned-to-dance-with-ai-motion-transfer-from-any-video-in/">Chapters, notes and transcript</a></td>
+<td width="50%" align="center" valign="top"><a href="https://www.youtube.com/watch?v=EhU7Jil9WAk"><img src="https://img.youtube.com/vi/EhU7Jil9WAk/maxresdefault.jpg" width="100%" alt="Image to 3D Made Easy: TRELLIS Step by Step With One-Click Install and Batch Processing"></a><br><a href="https://www.youtube.com/watch?v=EhU7Jil9WAk"><b>Image to 3D Made Easy: TRELLIS Step by Step With One-Click Install and Batch Processing</b></a><br><a href="https://furkangozukara.com/videos/step-by-step-trellis-tutorial-to-generate-amazing-high-quality-3d/">Chapters, notes and transcript</a></td>
+</tr>
+</table>
+
+## 📖 Guides on furkangozukara.com
+
+- [Image to 3D Model with Local AI: Pixal3D vs TRELLIS.2 Tested](https://furkangozukara.com/guides/image-to-3d-model-ai-local/): Turn one photo into a 3D model on your own GPU: Pixal3D vs TRELLIS.2 in ComfyUI and our Hi3DGen app, tested with times, VRAM, print fixes and texturing.
+- [Image to 3D Generation Apps](https://furkangozukara.com/topics/image-to-3d/): Generate 3D meshes from images: TRELLIS, TRELLIS 2, Hi3DGen, Hunyuan3D, TripoSR, TripoSF and SAM 3D Objects, with installers and tutorials.
+
+## 🧩 Related SECourses apps and posts
+
+- **[TRELLIS 2 App: Image to 3D Mesh & Texture With UniRig Auto Rigging](https://www.patreon.com/posts/147686623)**: Microsoft TRELLIS 2 premium app generates top quality 3D models with mesh and texture from images, with libraries precompiled for RTX 1000 to 5000 series GPUs. ([guide](https://furkangozukara.com/apps/trellis-2-app-image-to-3d-mesh-texture-with-unirig-auto-rigging/))
+- **[SAM 3D Objects Gradio App: 1-Click Image to 3D for Windows & Cloud](https://www.patreon.com/posts/144931360)**: Meta SAM 3D Objects Gradio app reconstructs full 3D shape, texture and layout from one image; a 30 MP image takes under 1 minute on RTX 5090. ([guide](https://furkangozukara.com/apps/sam-3d-objects-gradio-app-1-click-image-to-3d-for-windows-cloud/))
+- **[Henge 1-Click Video Studio: Character Swap, Motion Transfer, Head Swap](https://www.patreon.com/posts/174217342)**: Henge uses MiniMax H3 to swap characters, transfer motion, swap heads and sharpen videos; a 12 second Character Swap took about 4 minutes on an RTX 5090. ([guide](https://furkangozukara.com/apps/henge-1-click-video-studio-character-swap-motion-transfer-head-swap/))
+
+## 🔗 SECourses links
+
+[Patreon](https://www.patreon.com/c/SECourses) · [furkangozukara.com](https://furkangozukara.com/) · [YouTube](https://www.youtube.com/@SECourses) · [Discord](https://discord.com/servers/software-engineering-courses-secourses-772774097734074388) · [Stable Diffusion and generative AI hub](https://github.com/FurkanGozukara/Stable-Diffusion) · [About Dr. Furkan Gözükara](https://furkangozukara.com/about/)
+
+---
+
+## Original project README
+
+<!-- SECOURSES:END -->
+
 # <span><img src="./assets/LHM_logo_parsing.png" height="35" style="vertical-align: top;"> - Official PyTorch Implementation</span>
 
 #####  <p align="center"> [Lingteng Qiu<sup>*</sup>](https://lingtengqiu.github.io/), [Xiaodong Gu<sup>*</sup>](https://scholar.google.com.hk/citations?user=aJPO514AAAAJ&hl=zh-CN&oi=ao), [Peihao Li<sup>*</sup>](https://liphao99.github.io/), [Qi Zuo<sup>*</sup>](https://scholar.google.com/citations?user=UDnHe2IAAAAJ&hl=zh-CN), [Weichao Shen](https://scholar.google.com/citations?user=7gTmYHkAAAAJ&hl=zh-CN), [Junfei Zhang](https://scholar.google.com/citations?user=oJjasIEAAAAJ&hl=en), [Kejie Qiu](https://sites.google.com/site/kejieqiujack/home), [Weihao Yuan](https://weihao-yuan.com/)<br> [Guanying Chen<sup>+</sup>](https://guanyingc.github.io/), [Zilong Dong<sup>+</sup>](https://baike.baidu.com/item/%E8%91%A3%E5%AD%90%E9%BE%99/62931048), [Liefeng Bo](https://scholar.google.com/citations?user=FJwtMf0AAAAJ&hl=zh-CN)</p>
